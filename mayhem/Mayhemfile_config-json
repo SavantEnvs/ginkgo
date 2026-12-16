@@ -1,0 +1,9 @@
+project: savantenvs/ginkgo
+target: config-json
+cmds:
+  - cmd: /mayhem/fuzz_config_json
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/config-json/testsuite
