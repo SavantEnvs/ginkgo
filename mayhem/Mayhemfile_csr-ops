@@ -1,0 +1,9 @@
+project: savantenvs/ginkgo
+target: csr-ops
+cmds:
+  - cmd: /mayhem/fuzz_csr_ops
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/csr-ops/testsuite

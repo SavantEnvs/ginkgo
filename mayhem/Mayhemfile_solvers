@@ -1,0 +1,9 @@
+project: savantenvs/ginkgo
+target: solvers
+cmds:
+  - cmd: /mayhem/fuzz_solvers
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/solvers/testsuite
